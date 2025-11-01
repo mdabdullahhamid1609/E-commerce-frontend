@@ -1,0 +1,108 @@
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #555;
+  padding: 10px 20px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  gap: 5px;
+}
+
+.breadcrumbs img {
+  width: 12px;       /* arrow size */
+  height: 12px;
+  margin: 0 5px;     /* space between text and arrow */
+}
+
+.breadcrumbs span,
+.breadcrumbs a {
+  text-decoration: none;
+  color: #555;
+}
+
+.breadcrumbs a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.breadcrumbs span:last-child {
+  font-weight: 600;
+  color: #000;
+}
+
+/* ✅ Responsive Styles */
+
+/* --- Up to 1080px --- */
+@media (max-width: 1080px) {
+  .breadcrumbs {
+    font-size: 13px;
+    padding: 8px 16px;
+    gap: 4px;
+  }
+
+  .breadcrumbs img {
+    width: 10px;
+    height: 10px;
+    margin: 0 4px;
+  }
+}
+/* --- Up to 1260px (Large Desktop / Laptop) --- */
+@media (max-width: 1260px) {
+  .breadcrumbs {
+    font-size: 13.5px;
+    padding: 9px 18px;
+    gap: 4px;
+  }
+
+  .breadcrumbs img {
+    width: 11px;
+    height: 11px;
+    margin: 0 4px;
+  }
+
+  .breadcrumbs span:last-child {
+    font-weight: 600;
+  }
+}
+
+
+/* --- Up to 720px (Tablet) --- */
+@media (max-width: 720px) {
+  .breadcrumbs {
+    font-size: 12px;
+    padding: 8px 14px;
+    gap: 3px;
+  }
+
+  .breadcrumbs img {
+    width: 9px;
+    height: 9px;
+    margin: 0 3px;
+  }
+}
+
+/* --- Up to 480px (Mobile) --- */
+@media (max-width: 480px) {
+  .breadcrumbs {
+    flex-wrap: wrap;       /* allow text to wrap on small screens */
+    font-size: 11px;
+    padding: 6px 10px;
+    gap: 2px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .breadcrumbs img {
+    width: 8px;
+    height: 8px;
+    margin: 0 2px;
+  }
+
+  .breadcrumbs span,
+  .breadcrumbs a {
+    display: inline-block;
+  }
+}

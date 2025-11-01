@@ -1,0 +1,314 @@
+.productdisplay {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 80px;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+}
+
+.product-display-left {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.productdisplay-image-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.productdisplay-image-list img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.productdisplay-image-list img:hover {
+  border-color: #111;
+}
+
+.productdisplay-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-main-img {
+  width: 420px;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Right Section */
+.productdisplay-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.productdisplay-right h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+.product-right-star {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.product-right-star img {
+  width: 18px;
+  height: 18px;
+}
+
+.product-right-star p {
+  font-size: 14px;
+  color: #777;
+}
+
+.product-right-prices {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.product-right-price-old {
+  color: #888;
+  text-decoration: line-through;
+  font-size: 16px;
+}
+
+.product-right-price-new {
+  color: #e60023;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.product-description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.productdisplay-right-size {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.productdisplay-right-size h1 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+}
+
+.productdisplay-right-size div {
+  display: flex;
+  gap: 10px;
+}
+
+.productdisplay-right-size div div {
+  border: 1px solid #ccc;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.productdisplay-right-size div div:hover {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+button {
+  background-color: #111;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #e60023;
+}
+
+.productdisplay-right-category {
+  font-size: 14px;
+  color: #777;
+}
+
+.productdisplay-right-category span {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ✅ 1260px Breakpoint - Large Desktop */
+@media (max-width: 1260px) {
+  .productdisplay {
+    padding: 40px 70px;
+    gap: 35px;
+  }
+
+  .product-main-img {
+    width: 400px;
+    height: 460px;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 27px;
+  }
+
+  .product-description {
+    font-size: 15px;
+  }
+
+  .product-right-price-new {
+    font-size: 21px;
+  }
+}
+
+/* ✅ 1080px Breakpoint - Large Laptops */
+@media (max-width: 1080px) {
+  .productdisplay {
+    padding: 40px 50px;
+    gap: 30px;
+  }
+
+  .product-main-img {
+    width: 380px;
+    height: 440px;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 26px;
+  }
+
+  .product-right-price-new {
+    font-size: 20px;
+  }
+
+  .product-description {
+    font-size: 14px;
+  }
+}
+
+/* ✅ 720px Breakpoint - Tablets */
+@media (max-width: 720px) {
+  .productdisplay {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 30px;
+    gap: 25px;
+  }
+
+  .product-display-left {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .productdisplay-image-list {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .productdisplay-image-list img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .product-main-img {
+    width: 100%;
+    height: 400px;
+  }
+
+  .productdisplay-right {
+    align-items: center;
+    text-align: center;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 24px;
+  }
+
+  .product-description {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .productdisplay-right-size div {
+    justify-content: center;
+  }
+
+  button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* ✅ 480px Breakpoint - Mobile */
+@media (max-width: 480px) {
+  .productdisplay {
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .productdisplay-image-list img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .product-main-img {
+    width: 100%;
+    height: 320px;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 20px;
+  }
+
+  .product-right-price-new {
+    font-size: 18px;
+  }
+
+  .product-right-price-old {
+    font-size: 14px;
+  }
+
+  .product-description {
+    font-size: 13px;
+  }
+
+  .productdisplay-right-size h1 {
+    font-size: 16px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
